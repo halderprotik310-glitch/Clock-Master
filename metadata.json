@@ -1,0 +1,6 @@
+{
+  "name": "Clock master",
+  "description": "Premium full-featured Smart Clock application with World Clock, customizable Alarms, Stopwatch, Timer, Sleep Pattern Tracker, and an interactive Clock AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
